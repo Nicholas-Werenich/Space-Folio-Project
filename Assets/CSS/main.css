@@ -1,0 +1,227 @@
+*
+{
+    box-sizing: border-box;
+    font-family: 'Segoe UI Thin', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.5em;
+
+}
+
+body,
+h1
+{
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3
+{
+    color: white;
+}
+
+p
+{
+    color:
+        #828acc;
+}
+
+nav
+{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+}
+
+ul
+{
+    padding: 0;
+    list-style: none;
+
+}
+
+
+li
+{
+    display: inline-block;
+    margin: 0 20px;
+}
+
+hr
+{
+
+    height: 1px;
+    background-color: #daa936;
+    border: none;
+    width: 95%;
+
+}
+
+header
+{
+    background-color: #0a0b5b;
+
+}
+
+#meteors section,
+#contact
+{
+    background-color: #07083e;
+}
+
+section
+{
+    padding: 5px;
+    margin: 8px;
+}
+
+#container
+{
+    background-color:
+        #14153d;
+}
+
+#contact
+{
+    margin: 0px;
+}
+
+input,
+textarea
+{
+    text-align: left;
+    padding: 5px;
+    margin: 15px auto;
+    border-style: solid;
+    display: block;
+    width: 90%;
+
+    background-color: #14153d;
+    border-color: #888fa4;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+
+::placeholder
+{
+    color: #888fa4;
+}
+
+a
+{
+    text-decoration: none;
+    color: #828acc;
+}
+
+button
+{
+    border-color: #daa936;
+    border-radius: 15px;
+    background-color: transparent;
+    color: #daa936;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+
+footer
+{
+    background-color: #14153d;
+    width: 100%;
+}
+
+#filler-text
+{
+    display: grid;
+    color: #daa936;
+}
+
+@media only screen and (max-width: 800px)
+{
+    h1
+    {
+        text-align: center;
+    }
+
+    *
+    {
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media only screen and (min-width: 800px)
+{
+    *
+    {
+        text-align: center;
+    }
+
+    h1
+    {
+        float: left;
+        padding: 5px 50px;
+        display: inline;
+    }
+
+    hr
+    {
+        position: absolute;
+        top: 45px;
+        left: 50px;
+        width: 20%;
+    }
+
+    #meteors section
+    {
+
+        display: inline-block;
+        width: 47%;
+    }
+
+
+    #meteors section:nth-child(even)
+    {
+        float: left;
+    }
+
+    #meteors section:nth-child(odd)
+    {
+        float: right;
+    }
+
+    input,
+    textarea
+    {
+        max-width: 580px;
+        margin: 15px auto;
+    }
+}
+
+@media only screen and (min-width: 1280px)
+{
+    #meteors section
+    {
+        width: 23%;
+        flex: 1 1;
+    }
+
+    #meteors
+    {
+        flex: auto;
+        display: block;
+        width: 100%;
+    }
+
+    section p
+    {
+        display: block;
+        width: 100%;
+    }
+}
